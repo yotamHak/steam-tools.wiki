@@ -5,7 +5,7 @@ Helpful links for checking out users
 
 The script will add 3 buttons to any user profile on SteamGifts: Check Real CV, Non Activated and Multipile Wins
 
-# GoogleScriptsApp
+# [GoogleScriptApp](https://github.com/yotamHak/Steam-Related/wiki/Google-Apps-Script)
 A google script to help you organize your keys collection
 ### Features:
 * Check if you own the game
