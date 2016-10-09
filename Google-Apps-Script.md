@@ -16,7 +16,7 @@
 12. [Image](http://imgur.com/4I52wzc.png) - Click run and authorize the requested permissions
 
 ### And you're done!
-The data will be added once you fill in the game name under Name column,
+**The data will be added once you fill in the game name under Name column.**
 
 **The name of the game must be exactly how it's on the steam store for it to be recognized!**
-### The data is based on Steam API, isThereAnyDeal.com DB and [EnhancedSteam](http://www.enhancedsteam.com/) API
+### The data is based on Steam API, [isThereAnyDeal](https://isthereanydeal.com/specials/#/filter:bundle) and [EnhancedSteam](http://www.enhancedsteam.com/) API
