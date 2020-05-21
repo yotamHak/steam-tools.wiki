@@ -14,3 +14,6 @@ A google script to help you organize your keys collection
 * Adds a date when it was added
 * Highlights duped keys
 * Adds Data validations and ruling for easy usage and distinction between columns
+
+# Redeem Steam Key
+Auto register a steam key and send the result to your desired Discord channel using Discord WebHook
